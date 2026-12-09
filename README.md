@@ -4,8 +4,14 @@
 **Research Interests:** Computer Vision, Visual Correspondence, Deep Learning, and Representation Learning  
 *Prospective MS / Integrated MS-PhD Student (Fall 2027)*
 
-[![LinkedIn](https://shields.io)](https://linkedin.com)
-[![Email](https://shields.io)](mailto:developertalha4@gmail.com)
+<p>
+  <a href="https://linkedin.com">
+    <img src="https://shields.io" alt="LinkedIn" />
+  </a>
+  <a href="mailto:developertalha4@gmail.com">
+    <img src="https://shields.io" alt="Email" />
+  </a>
+</p>
 
 ---
 
