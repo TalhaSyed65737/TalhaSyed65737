@@ -1,66 +1,40 @@
-<h1 align="center">Hi, I'm Syed Talha Umar 👋</h1>
+# Hi, I'm Syed Talha Umar 👋
 
-<p align="center">
-  Computer Science Graduate from Peshawar, Pakistan<br>
-  Interested in NLP, LLMs and Computer Vision<br>
-  Seeking a Master's degree in AI
-</p>
+**BS Computer Science Graduate** | University of Agriculture, Peshawar, Pakistan  
+**Research Interests:** Computer Vision, Visual Correspondence, Deep Learning, and Representation Learning  
+*Prospective MS / Integrated MS-PhD Student (Fall 2027)*
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/syed-talha-88623a322/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="mailto:developertalha4@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-  </a>
-</p>
+[![LinkedIn](https://shields.io)](https://linkedin.com)
+[![Email](https://shields.io)](mailto:developertalha4@gmail.com)
 
 ---
 
-## 🧠 About me
+## 🔬 About Me
 
-I started AI after finishing most of my CS degree. A face and voice recognition attendance system I built made me serious about it, and since then I have been learning machine learning, NLP, LLMs and RAG, and building projects with them.
+I am a Computer Science graduate focusing on **Computer Vision** and **Deep Learning**. My hands-on work spans image classification, facial recognition, convolutional neural networks (CNNs), and Transformer architectures. I am currently preparing for graduate research (MS / Integrated MS-PhD) to explore fine-grained visual matching, semantic correspondence, and deep representation learning.
 
-## 🛠️ Skills
+---
 
-**AI & Machine Learning**
+## 🚀 Featured Computer Vision & AI Projects
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+| Project | Description | Tech Stack |
+| :--- | :--- | :--- |
+| **Guava Disease Classification** | End-to-end plant disease detection pipeline using transfer learning and fine-tuned MobileNetV2, achieving **95% test accuracy**. | `Python`, `TensorFlow`, `Keras`, `MobileNetV2` |
+| **Smart Attendance System** | Real-time automated attendance system combining computer vision, facial recognition, and voice interaction with a web dashboard. | `Python`, `OpenCV`, `Face Recognition`, `React` |
+| **PyTorch CNN & Deep Learning Labs** | Custom Convolutional Neural Networks (CNNs) trained and evaluated from scratch on CIFAR-10, focusing on augmentation and feature extraction. | `Python`, `PyTorch`, `NumPy`, `Matplotlib` |
+| **Transformer Text Summarization** | Sequence-to-sequence summarization system built with a fine-tuned T5 Transformer architecture and served via REST API. | `PyTorch`, `Hugging Face`, `T5`, `FastAPI` |
 
-**Backend & Databases**
+---
 
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+## 🛠 Technical Stack
 
-**Tools**
+* **Deep Learning & Computer Vision:** PyTorch, TensorFlow, Keras, OpenCV, Hugging Face Transformers, Scikit-learn
+* **Data & Scientific Computing:** Python, NumPy, Pandas, Matplotlib, Jupyter
+* **Backend & Deployment:** FastAPI, Node.js, Express, REST APIs, PostgreSQL, MongoDB, Git
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-
-## 🚀 Featured projects
-
-| Project | What it does |
-|---|---|
-| [Smart Attendance System](https://github.com/TalhaSyed65737/YOUR-REPO-NAME) | Marks attendance using face recognition and voice-based interaction, with a React web interface. |
-| [Transformer Text Summarization](https://github.com/TalhaSyed65737/YOUR-REPO-NAME) | Generates summaries from input text using a Transformer model, served through a FastAPI backend. |
-| [Smart E-Commerce Analytics](https://github.com/TalhaSyed65737/YOUR-REPO-NAME) | Customer segmentation with K-Means and sales forecasting with Linear Regression. |
-| [Royal Mall](https://github.com/TalhaSyed65737/YOUR-REPO-NAME) | My final-year project: a full-stack e-commerce store built with React, Node.js, Express and MongoDB. |
-
-## 📚 Currently learning
-
-LLMs, RAG with LangChain, and research skills in NLP.
+---
 
 ## 📫 Contact
 
-LinkedIn: [syed-talha-88623a322](https://www.linkedin.com/in/syed-talha-88623a322/)
-Email: developertalha4@gmail.com
+* **Email:** developertalha4@gmail.com
+* **LinkedIn:** [https://linkedin.com](https://linkedin.com)
