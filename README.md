@@ -20,7 +20,7 @@ I am a recent Computer Science graduate with hands-on experience in image classi
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
 | [**Guava Disease Classification**](https://github.com/TalhaSyed65737/Fruit_disease_classification) | Fine-tuned MobileNetV2 with transfer learning, reaching 95% accuracy on a held-out set of 382 images. Served through FastAPI with a React interface. | Python, TensorFlow, Keras, FastAPI, React |
-| [**Smart Attendance System**](LINK-TO-REPO) | Attendance system using face recognition and voice-based interaction, with a web frontend. | Python, Computer Vision, React, Tailwind CSS |
+| [**Smart Attendance System**](https://github.com/TalhaSyed65737/Attend_Smart) | Attendance system using face recognition and voice-based interaction, with a web frontend. | Python, Computer Vision, React, Tailwind CSS |
 | [**Transformer Text Summarization**](https://github.com/TalhaSyed65737/Text_summarization_project) | Text summarization with a Transformer model and a FastAPI backend. | Python, Transformers, FastAPI |
 
 ---
