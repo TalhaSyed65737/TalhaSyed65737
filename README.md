@@ -35,5 +35,5 @@ I am a recent Computer Science graduate with hands-on experience in image classi
 
 ## Contact
 
-* Email: developertalha4@gmail.com
+* Email: syyed.talha4@gmail.com
 * LinkedIn: [syed-talha-88623a322](https://www.linkedin.com/in/syed-talha-88623a322/)
